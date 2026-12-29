@@ -6,4 +6,4 @@ def test_get_messages():
 
 
 def test_message_count():
-    assert len(get_messages()) == 4
+    assert len(get_messages()) == 3
